@@ -24,7 +24,9 @@ export const createUser = async (
 ) => {
   try {
     const { name, email } = req.body;
+    console.log("from request",{email , name})
     const user = await createUserService(name, email);
+    console.log( "from database ", user)
     res.status(201).json(user);
   } catch (error) {
     next(error);
