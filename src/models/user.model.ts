@@ -18,5 +18,6 @@ export const createUserInDB = async (name: string, email: string) => {
     "INSERT INTO users (name, email) VALUES ($1, $2) RETURNING *",
     [name, email]
   );
+  console.log(createUserInDB,"create 21 user model");
   return result.rows[0];
 };
