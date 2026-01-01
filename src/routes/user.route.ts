@@ -3,7 +3,7 @@ import { createUser, getUsers } from "../controllers/user.controller";
 
 const router = Router();
 
-router.get("/", getUsers);
-router.post("/",createUser);
+router.get("/all-users", getUsers);
+router.post("/new-user",createUser);
 
 export default router;
